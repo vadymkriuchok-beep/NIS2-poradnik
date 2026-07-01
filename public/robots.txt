@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you/
+Disallow: /diagnostics/
+Disallow: /.netlify/functions/
+
+Sitemap: https://nis2-checklista-msp.netlify.app/sitemap.xml

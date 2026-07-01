@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10"
+  },
+  "dependencies": {
+    "@netlify/blobs": "latest"
+  }
+}
